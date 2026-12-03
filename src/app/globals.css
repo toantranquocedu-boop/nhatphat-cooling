@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Layer 1: Primitive Tokens */
+  --np-blue-500: #015581;
+  --np-blue-600: #01486E;
+  --np-blue-700: #013B5A;
+  --np-ice-50: #F5F8FB;
+  --np-ice-100: #EAF2F8;
+  --np-steel-600: #475569;
+  --np-steel-800: #213242;
+  --np-steel-900: #152534;
+  --np-amber-600: #D97706;
+  --np-amber-700: #B45309;
+
+  /* Layer 2: Semantic Tokens (60-30-10 Balance) */
+  --surface-canvas: var(--np-ice-50);
+  --surface-card: #FFFFFF;
+  --surface-subtle: var(--np-ice-100);
+  --brand-primary: var(--np-blue-500);
+  --brand-primary-hover: var(--np-blue-600);
+  --brand-deep: var(--np-blue-700);
+  --text-primary: var(--np-steel-900);
+  --text-secondary: var(--np-steel-800);
+  --text-muted: var(--np-steel-600);
+  --cta-accent: var(--np-amber-600);
+  --cta-accent-hover: var(--np-amber-700);
+
+  /* Layer 3: Component Tokens */
+  --header-utility-bg: #013B5A;
+  --card-border-subtle: #DCE6EF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--text-secondary);
+    @apply antialiased selection:bg-brand-500 selection:text-white;
+  }
+
+  a,
+  button {
+    touch-action: manipulation;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.heading-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.spec-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sleek deep Cold Navy-Sapphire refrigeration background */
+.bg-frost-sapphire {
+  background:
+    radial-gradient(circle at 80% 28%, rgba(56, 189, 248, 0.22) 0%, rgba(14, 165, 233, 0.06) 40%, transparent 66%),
+    radial-gradient(circle at 14% 84%, rgba(186, 230, 253, 0.12) 0%, transparent 48%),
+    linear-gradient(125deg, #062135 0%, #013F63 52%, #015581 100%);
+}
+
+/* Subtle refined snowflake crystal pattern overlay */
+.bg-snowflake-mesh {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='rgba(224,242,254,0.055)' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M60 22v76M22 60h76M33 33l54 54M87 33L33 87'/%3E%3Cpath d='M54 30l6 6 6-6M54 90l6-6 6 6M30 54l6 6-6 6M90 54l-6 6 6 6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
