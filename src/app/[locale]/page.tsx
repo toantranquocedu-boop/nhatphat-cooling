@@ -21,12 +21,12 @@ import type { CategorySlug, Locale, Product } from "@/types";
 export const dynamic = "force-dynamic";
 
 const CATEGORY_LIFESTYLE_IMG: Record<CategorySlug, string> = {
-  "counter-inox": "/images/products/ncr-2s-1500-inox.jpg",
-  "beer-cabinet": "/images/products/beer-dw-top-4b.jpg",
-  "counter-glass": "/images/products/nc-2g-1200-glass.jpg",
-  saladette: "/images/products/nsr-2s-1200.jpg",
-  "upright-inox": "/images/products/nur-4s-1100.jpg",
-  customize: "/images/products/nl-1350-glass.jpg",
+  "counter-inox": "/images/lifestyle/counter-inox.jpg",
+  "beer-cabinet": "/images/lifestyle/beer-cabinet.jpg",
+  "counter-glass": "/images/lifestyle/counter-glass.jpg",
+  saladette: "/images/lifestyle/saladette.jpg",
+  "upright-inox": "/images/lifestyle/upright-inox.jpg",
+  customize: "/images/lifestyle/customize-oem.jpg",
 };
 
 const CATEGORY_SHOWCASE_MODELS: Record<CategorySlug, string[]> = {
@@ -289,23 +289,21 @@ export default async function HomePage({
 
                   {/* 5-Column Row: 1 Tall Lifestyle Photo Left + 4 Crisp Product Cards Right */}
                   <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-                    {/* Left Feature Studio Spotlight Card */}
+                    {/* Left Feature Authentic Lifestyle Photo */}
                     <Link
                       href={`/${locale}/products?category=${cat.slug}`}
-                      className="group lg:col-span-3 flex flex-col bg-white rounded-xl overflow-hidden border border-brand-200 shadow-sm hover:border-brand-500 hover:shadow-md transition"
+                      className="group relative lg:col-span-3 rounded-xl overflow-hidden border border-steel-200/90 shadow-sm min-h-[280px] lg:min-h-[310px] block bg-[#062135]"
                     >
-                      <div className="bg-gradient-to-b from-white to-[#F4F8FB] p-5 flex-1 flex items-center justify-center min-h-[190px]">
-                        <img
-                          src={CATEGORY_LIFESTYLE_IMG[cat.slug]}
-                          alt={catName}
-                          className="max-h-[195px] w-full object-contain group-hover:scale-105 transition-transform duration-500"
-                        />
-                      </div>
-                      <div className="bg-gradient-to-br from-[#062135] via-[#013F63] to-[#015581] p-4 text-white">
+                      <img
+                        src={CATEGORY_LIFESTYLE_IMG[cat.slug]}
+                        alt={catName}
+                        className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                      />
+                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#062135]/95 via-[#062135]/60 to-transparent pt-10 px-4 pb-3.5 text-white">
                         <p className="text-xs font-bold uppercase tracking-wider text-sky-200">
                           {cat.tempBadge}
                         </p>
-                        <p className="text-xs text-white/95 line-clamp-2 mt-1 leading-snug">
+                        <p className="text-xs text-white/95 line-clamp-2 mt-0.5 leading-snug">
                           {locale === "en" ? cat.shortDesc_en : cat.shortDesc_vi}
                         </p>
                       </div>
