@@ -21,7 +21,7 @@ export async function generateMetadata({
     : {
         title: "Nhà Máy Sản Xuất, Gia Công OEM & Tuyển Đại Lý Toàn Quốc",
         description:
-          "Nhà máy Điện Lạnh Nhật Phát tại Km 15 Đại Lộ Thăng Long – Hà Nội nhận gia công OEM, thiết kế tủ lạnh customize và tuyển đại lý phân phối toàn quốc.",
+          "Nhà máy Điện Lạnh Nhật Phát tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội nhận gia công OEM, thiết kế tủ lạnh customize và tuyển đại lý phân phối toàn quốc.",
       };
 }
 

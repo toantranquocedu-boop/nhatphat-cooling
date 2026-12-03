@@ -292,10 +292,10 @@ By keeping chilled GN topping pans directly above refrigerated bulk storage, lin
 Thiết bị nhập khẩu từ vùng ôn đới thường gặp tình trạng đổ mồ hôi vỏ tủ hoặc hạ nhiệt chậm khi đặt trong bếp nóng 35°C tại Việt Nam. Sản phẩm của Điện Lạnh Nhật Phát được tính toán công suất máy nén, dàn nóng và lớp foam PU chuyên biệt cho môi trường nhiệt đới.
 
 ### 2. Chủ động sản xuất Customize & OEM theo dự án
-Từ tủ rượu vang Inox 304 cao 2m4, tủ kem tươi kiosk cho đến tủ mát kính lùa 2 mặt — nhà máy tại Km 15 Đại Lộ Thăng Long đáp ứng linh hoạt cả đơn lẻ customize lẫn đơn hàng OEM số lượng lớn cho đại lý.
+Từ tủ rượu vang Inox 304 cao 2m4, tủ kem tươi kiosk cho đến tủ mát kính lùa 2 mặt — nhà máy tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội đáp ứng linh hoạt cả đơn lẻ customize lẫn đơn hàng OEM số lượng lớn cho đại lý.
 
 ### 3. Sẵn hàng giao 24h & không gián đoạn kinh doanh
-Với gần 40 model tiêu chuẩn sẵn kho cùng trung tâm kỹ thuật trực tiếp tại nhà máy Hà Nội (Km 15 Đại Lộ Thăng Long), đại lý và chủ chuỗi F&B luôn được bảo vệ tối đa về tiến độ khai trương và hậu mãi trọn đời trên toàn quốc.`,
+Với gần 40 model tiêu chuẩn sẵn kho cùng trung tâm kỹ thuật trực tiếp tại nhà máy Hà Nội (Quốc Oai – Hà Nội), đại lý và chủ chuỗi F&B luôn được bảo vệ tối đa về tiến độ khai trương và hậu mãi trọn đời trên toàn quốc.`,
     content_en: `### 1. Engineered for Vietnam's Tropical Kitchen Climate
 Units imported from temperate regions frequently suffer cabinet sweating and sluggish pull-down in 35°C humid kitchens. Nhat Phat calibrates compressors, condensers, and PU insulation specifically for local conditions.
 
@@ -303,7 +303,7 @@ Units imported from temperate regions frequently suffer cabinet sweating and slu
 From 2.4m SUS304 wine cabinets to dual-side sliding glass chillers, our Hanoi factory delivers both bespoke one-off builds and high-volume private-label distributor runs.
 
 ### 3. 24-Hour Stock Dispatch & Lifetime Spare Parts
-With stocked standard models and direct spare parts inventory at our Hanoi factory (Km 15 Thang Long Blvd), distributors and chains protect opening deadlines and nationwide uptime.`,
+With stocked standard models and direct spare parts inventory at our Hanoi factory (Phuong Cach Stadium, Quoc Oai), distributors and chains protect opening deadlines and nationwide uptime.`,
     coverImage: "/images/factory/oem-factory.jpg",
     publishedAt: "2026-11-18",
     readTimeMinutes: 4,

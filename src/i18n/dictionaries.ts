@@ -433,7 +433,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       kicker: "NHÀ MÁY SẢN XUẤT · OEM · HỢP TÁC ĐẠI LÝ",
       title: "Nhà Máy Điện Lạnh Nhật Phát — Đối Tác OEM & Phân Phối Toàn Quốc",
       subtitle:
-        "Tọa lạc tại Km 15 Đại Lộ Thăng Long, An Khánh, Hà Nội — làm chủ hoàn toàn quy trình cơ khí inox, đổ foam PU, lắp ráp hệ lạnh R290 và kiểm định vận hành thực tế.",
+        "Tọa lạc tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội — làm chủ hoàn toàn quy trình cơ khí inox, đổ foam PU, lắp ráp hệ lạnh R290 và kiểm định vận hành thực tế.",
       capTitle: "Năng Lực Dây Chuyền Nhà Máy",
       capCards: [
         {
@@ -454,7 +454,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           metric: "Kho xưởng Hà Nội",
           title: "Bảo hành 24–36 tháng & Hậu mãi trực tiếp",
-          desc: "Sẵn kho máy và linh kiện chính hãng trực tiếp tại nhà máy Hà Nội (Km 15 Đại Lộ Thăng Long), giao hàng & hỗ trợ kỹ thuật toàn quốc.",
+          desc: "Sẵn kho máy và linh kiện chính hãng trực tiếp tại nhà máy Hà Nội (Sân Bóng Phượng Cách, Quốc Oai), giao hàng & hỗ trợ kỹ thuật toàn quốc.",
         },
       ],
       processTitle: "Quy Trình Gia Công OEM & Thiết Kế Customize (5 Bước)",
@@ -760,7 +760,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       kicker: "FACTORY · OEM MANUFACTURING · DEALER NETWORK",
       title: "Nhat Phat Factory — OEM Manufacturing & Nationwide Distribution",
       subtitle:
-        "Located at Km 15 Thang Long Boulevard, An Khanh, Hanoi — vertically integrated from CNC stainless fabrication and high-density PU foaming to R290 refrigeration assembly and ambient QC testing.",
+        "Located at Phuong Cach Stadium, Quoc Oai, Hanoi — vertically integrated from CNC stainless fabrication and high-density PU foaming to R290 refrigeration assembly and ambient QC testing.",
       capTitle: "In-House Production Capabilities",
       capCards: [
         {
@@ -781,7 +781,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           metric: "Hanoi Factory",
           title: "24–36 Month Warranty & Direct Support",
-          desc: "Stocked equipment and genuine spare parts directly at our Hanoi factory (Km 15 Thang Long Blvd), with nationwide delivery & technical service.",
+          desc: "Stocked equipment and genuine spare parts directly at our Hanoi factory (Phuong Cach Stadium, Quoc Oai), with nationwide delivery & technical service.",
         },
       ],
       processTitle: "5-Step OEM & Custom Manufacturing Process",

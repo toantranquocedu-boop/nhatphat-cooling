@@ -95,7 +95,7 @@ export default async function ContactPage({
                   </span>
                   <a
                     href={`tel:${settings.hotlineRaw}`}
-                    className="font-extrabold text-brand-600 text-base spec-mono hover:underline"
+                    className="font-extrabold text-brand-600 text-base tabular-nums hover:underline"
                   >
                     {settings.hotlineDisplay} ({settings.hotlineIntl})
                   </a>

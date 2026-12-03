@@ -109,7 +109,7 @@ export function Footer({
               <PhoneCall className="w-4 h-4 text-ice-400 shrink-0" />
               <a
                 href={`tel:${settings.hotlineRaw}`}
-                className="text-white font-bold hover:text-ice-400 spec-mono"
+                className="text-white font-bold hover:text-ice-400 tabular-nums"
               >
                 {settings.hotlineDisplay} ({settings.hotlineIntl})
               </a>
