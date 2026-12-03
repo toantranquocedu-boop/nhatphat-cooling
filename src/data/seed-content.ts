@@ -24,7 +24,7 @@ export const SEED_PROJECTS: ProjectCase[] = [
       "04x 4-Door Dual Upright Units 1100L (NUFR-4S128)",
       "06x 3-Door Stainless Prep Chillers 1800x750 (NCR-3S187)",
     ],
-    image: "/images/factory/hero-industrial.jpg",
+    image: "/images/products/nuf-6s-1750.jpg",
     year: "2026",
   },
   {
@@ -76,7 +76,7 @@ export const SEED_PROJECTS: ProjectCase[] = [
       "03x Dual-Side Sliding Glass Chillers 800L (OEM-SL800)",
       "04x 3-Door Saladettes 1800x750 (NSR-3S187)",
     ],
-    image: "/images/products/customize-oem.jpg",
+    image: "/images/products/nl-1350-glass.jpg",
     year: "2025",
   },
   {
@@ -100,7 +100,7 @@ export const SEED_PROJECTS: ProjectCase[] = [
       "30+ Upright 4-Door 1100L units per batch",
       "40+ Undercounter 1.2m–1.8m units per batch",
     ],
-    image: "/images/factory/oem-factory.jpg",
+    image: "/images/products/ncr-3s-1800-inox.jpg",
     year: "2026",
   },
 ];
@@ -128,7 +128,7 @@ Khi thiết kế bếp nhà hàng, việc chọn sai dung tích tủ đông thư
 Nếu diện tích mặt bằng hạn chế nhưng cần đồng thời cả ngăn đông (-18°C ~ 0°C) và ngăn mát (0°C ~ 10°C), dòng **NUFR-4S128 (4 cánh 1100L với 2 chế độ độc lập)** là giải pháp kinh tế nhất. Bạn có thể bảo quản riêng biệt thực phẩm đông và tươi mà không lẫn mùi.
 
 ### 3. Lưu ý về môi trường lắp đặt tại Việt Nam
-Khí hậu nóng ẩm và nhiệt độ bếp nấu thường lên tới 32–38°C. Hãy luôn chọn tủ sử dụng **Foam cách nhiệt PU mật độ cao**, **môi chất lạnh R290** và **làm lạnh bằng quạt gió xả đá tự động** như tiêu chuẩn sản xuất tại nhà máy Điện Lạnh Nhật Phát để tủ hạ nhiệt nhanh và bền máy nén.`,
+Khí hậu nóng ẩm và nhiệt độ bếp nấu thường lên tới 32–38°C. Hãy luôn chọn tủ sử dụng **Foam cách nhiệt PU mật độ cao**, **môi chất lạnh R290** và **làm lạnh bằng quạt gió xả đá tự động** như tiêu chuẩn sản xuất tại nhà máy Nhật Phát để tủ hạ nhiệt nhanh và bền máy nén.`,
     content_en: `### 1. Match Cabinet Volume to Daily Covers & Delivery Cycles
 Under-sizing a commercial freezer forces overpacking that blocks ventilated airflow, while over-sizing wastes floor space and energy.
 
@@ -174,7 +174,7 @@ With zero ozone depletion (ODP = 0) and ultra-low global warming potential (GWP 
 
 ### 3. Nano-Coated Exterior & Mirror-Finish Interior
 Our anti-fingerprint nano-coated exterior resists kitchen grease and smudges, while rounded mirror-finish stainless interiors make end-of-shift sanitation fast and thorough.`,
-    coverImage: "/images/factory/oem-factory.jpg",
+    coverImage: "/images/factory/foam-quality-advantages.jpg",
     publishedAt: "2026-10-25",
     readTimeMinutes: 4,
     featured: true,
@@ -200,7 +200,7 @@ Trong môi trường bếp ăn có nhiều hơi dầu mỡ và bụi mịn, nế
 4. **Dùng chổi mềm hoặc máy xịt khí nén** thổi sạch bụi dọc theo khe phin tản nhiệt thép mạ đồng (không bẻ cong lá tản nhiệt).
 5. **Kiểm tra gioăng cửa từ tính**, lau sạch bằng nước ấm rồi đẩy cụm máy vào vị trí cũ và cấp điện lại.
 
-Thực hiện đều đặn giúp thiết bị luôn hạ nhiệt nhanh đúng chuẩn và phát huy tối đa chế độ bảo hành máy nén **36 tháng** từ Điện Lạnh Nhật Phát.`,
+Thực hiện đều đặn giúp thiết bị luôn hạ nhiệt nhanh đúng chuẩn và phát huy tối đa chế độ bảo hành máy nén **36 tháng** từ Nhật Phát.`,
     content_en: `### Why Clean Condensers Every 30–60 Days?
 Airborne kitchen grease quickly clogs condenser fins, driving head pressure up, spiking electricity bills, and risking premature compressor failure.
 
@@ -289,7 +289,7 @@ By keeping chilled GN topping pans directly above refrigerated bulk storage, lin
     excerpt_en:
       "Eliminate import lead times, customize footprints to exact architectural plans, and secure 36-month local warranty backing.",
     content_vi: `### 1. Tối ưu riêng cho điều kiện khí hậu nóng ẩm Việt Nam
-Thiết bị nhập khẩu từ vùng ôn đới thường gặp tình trạng đổ mồ hôi vỏ tủ hoặc hạ nhiệt chậm khi đặt trong bếp nóng 35°C tại Việt Nam. Sản phẩm của Điện Lạnh Nhật Phát được tính toán công suất máy nén, dàn nóng và lớp foam PU chuyên biệt cho môi trường nhiệt đới.
+Thiết bị nhập khẩu từ vùng ôn đới thường gặp tình trạng đổ mồ hôi vỏ tủ hoặc hạ nhiệt chậm khi đặt trong bếp nóng 35°C tại Việt Nam. Sản phẩm của Nhật Phát được tính toán công suất máy nén, dàn nóng và lớp foam PU chuyên biệt cho môi trường nhiệt đới.
 
 ### 2. Chủ động sản xuất Customize & OEM theo dự án
 Từ tủ rượu vang Inox 304 cao 2m4, tủ kem tươi kiosk cho đến tủ mát kính lùa 2 mặt — nhà máy tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội đáp ứng linh hoạt cả đơn lẻ customize lẫn đơn hàng OEM số lượng lớn cho đại lý.
@@ -304,7 +304,7 @@ From 2.4m SUS304 wine cabinets to dual-side sliding glass chillers, our Hanoi fa
 
 ### 3. 24-Hour Stock Dispatch & Lifetime Spare Parts
 With stocked standard models and direct spare parts inventory at our Hanoi factory (Phuong Cach Stadium, Quoc Oai), distributors and chains protect opening deadlines and nationwide uptime.`,
-    coverImage: "/images/factory/oem-factory.jpg",
+    coverImage: "/images/products/beer-dw-top-4b.jpg",
     publishedAt: "2026-11-18",
     readTimeMinutes: 4,
     featured: false,

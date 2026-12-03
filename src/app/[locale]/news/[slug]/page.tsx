@@ -68,8 +68,8 @@ export default async function ArticleDetailPage({
       </Link>
 
       <article className="bg-white rounded-2xl border border-steel-200 overflow-hidden shadow-sm">
-        <div className="h-64 sm:h-80 bg-steel-100">
-          <img src={article.coverImage} alt={title} className="w-full h-full object-cover" />
+        <div className="h-64 sm:h-80 bg-white border-b border-steel-100 p-4 flex items-center justify-center">
+          <img src={article.coverImage} alt={title} className="max-h-full w-full object-contain" />
         </div>
         <div className="p-6 sm:p-10 space-y-6">
           <div className="flex flex-wrap items-center gap-3 text-xs text-steel-500">

@@ -23,7 +23,7 @@ export async function generateMetadata({
     : {
         title: "Kiến Thức Điện Lạnh Công Nghiệp & Tin Tức F&B",
         description:
-          "Cẩm nang chọn tủ đông inox, bàn mát, hướng dẫn bảo trì dàn nóng và giải pháp OEM từ nhà máy Điện Lạnh Nhật Phát.",
+          "Cẩm nang chọn tủ đông inox, bàn mát, hướng dẫn bảo trì dàn nóng và giải pháp OEM từ nhà máy Nhật Phát.",
       };
 }
 
@@ -60,11 +60,11 @@ export default async function NewsPage({
               href={`/${locale}/news/${art.slug}`}
               className="group bg-white rounded-xl border border-steel-200 hover:border-brand-500 hover:shadow-lg transition overflow-hidden flex flex-col"
             >
-              <div className="h-52 bg-steel-100 overflow-hidden">
+              <div className="h-52 bg-white border-b border-steel-100 p-3 flex items-center justify-center overflow-hidden">
                 <img
                   src={art.coverImage}
                   alt={locale === "en" ? art.title_en : art.title_vi}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  className="max-h-full w-full object-contain group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <div className="p-5 flex-1 flex flex-col">

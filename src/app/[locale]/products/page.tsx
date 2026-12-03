@@ -22,7 +22,7 @@ export async function generateMetadata({
     : {
         title: "Danh Mục Thiết Bị Lạnh Công Nghiệp (50+ Model)",
         description:
-          "Tra cứu thông số kỹ thuật tủ đông inox, tủ mát inox, bàn lạnh, bàn salad, tủ bảo quản bia và tủ lạnh customize của Điện Lạnh Nhật Phát.",
+          "Tra cứu thông số kỹ thuật tủ đông inox, tủ mát inox, bàn lạnh, bàn salad, tủ bảo quản bia và tủ lạnh customize của Nhật Phát.",
       };
 }
 

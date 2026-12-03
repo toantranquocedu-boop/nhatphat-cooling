@@ -21,7 +21,7 @@ export async function generateMetadata({
     : {
         title: "Nhà Máy Sản Xuất, Gia Công OEM & Tuyển Đại Lý Toàn Quốc",
         description:
-          "Nhà máy Điện Lạnh Nhật Phát tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội nhận gia công OEM, thiết kế tủ lạnh customize và tuyển đại lý phân phối toàn quốc.",
+          "Nhà máy Nhật Phát tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội nhận gia công OEM, thiết kế tủ lạnh customize và tuyển đại lý phân phối toàn quốc.",
       };
 }
 
@@ -38,10 +38,6 @@ export default async function OemFactoryPage({
     <div>
       {/* Luminous Sapphire Frost Factory Hero */}
       <section className="relative bg-frost-sapphire text-white py-20 overflow-hidden">
-        <div
-          className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity"
-          style={{ backgroundImage: "url('/images/factory/oem-factory.jpg')" }}
-        />
         <div className="absolute inset-0 bg-snowflake-mesh pointer-events-none" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
@@ -122,11 +118,16 @@ export default async function OemFactoryPage({
           </div>
           <div className="lg:col-span-5">
             <div className="bg-steel-50 border border-steel-200 rounded-2xl p-6 space-y-4">
-              <img
-                src={BRAND.letterheadPath}
-                alt="Điện Lạnh Nhật Phát"
-                className="w-full rounded-lg border border-steel-200 bg-white p-2"
-              />
+              <div className="rounded-xl border border-steel-200 bg-white p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+                <img
+                  src={BRAND.logoPath}
+                  alt="Nhật Phát"
+                  className="h-10 w-auto object-contain object-left shrink-0"
+                />
+                <p className="text-xs font-extrabold text-brand-700 leading-snug">
+                  {locale === "en" ? BRAND.companyNameEn : BRAND.companyNameVi}
+                </p>
+              </div>
               <div className="flex items-start gap-3 text-xs text-steel-600">
                 <ShieldCheck className="w-5 h-5 text-brand-500 shrink-0" />
                 <p>

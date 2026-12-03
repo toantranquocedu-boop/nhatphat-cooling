@@ -45,11 +45,11 @@ export async function sendOemInquiryEmails(
 
   const isEn = inquiry.locale === "en";
   const customerSubject = isEn
-    ? `[Nhat Phat Refrigeration] Inquiry Confirmation (${inquiry.code})`
-    : `[Điện Lạnh Nhật Phát] Xác nhận tiếp nhận thông tin liên hệ (${inquiry.code})`;
+    ? `[Nhat Phat] Inquiry Confirmation (${inquiry.code})`
+    : `[Nhật Phát] Xác nhận tiếp nhận thông tin liên hệ (${inquiry.code})`;
   const customerHtml = isEn
-    ? `<p>Dear ${inquiry.customerName},</p><p>We have received your inquiry (${inquiry.code}). Our engineering & partnership team at Nhat Phat Refrigeration Factory will contact you shortly via ${inquiry.phone}.</p><p>Hotline/Zalo: ${settings.hotlineIntl} · ${settings.factoryAddressEn}</p>`
-    : `<p>Kính gửi anh/chị ${inquiry.customerName},</p><p>Nhà máy Điện Lạnh Nhật Phát đã tiếp nhận thông tin của anh/chị (Mã: <strong>${inquiry.code}</strong>). Bộ phận Kỹ thuật & Tư vấn sẽ liên hệ lại sớm nhất qua SĐT/Zalo ${inquiry.phone}.</p><p>Hotline/Zalo: ${settings.hotlineDisplay} · Nhà máy: ${settings.factoryAddressVi}</p>`;
+    ? `<p>Dear ${inquiry.customerName},</p><p>We have received your inquiry (${inquiry.code}). Our engineering & partnership team at Nhat Phat Factory will contact you shortly via ${inquiry.phone}.</p><p>Hotline/Zalo: ${settings.hotlineIntl} · ${settings.factoryAddressEn}</p>`
+    : `<p>Kính gửi anh/chị ${inquiry.customerName},</p><p>Nhà máy Nhật Phát đã tiếp nhận thông tin của anh/chị (Mã: <strong>${inquiry.code}</strong>). Bộ phận Kỹ thuật & Tư vấn sẽ liên hệ lại sớm nhất qua SĐT/Zalo ${inquiry.phone}.</p><p>Hotline/Zalo: ${settings.hotlineDisplay} · Nhà máy: ${settings.factoryAddressVi}</p>`;
 
   if (!resend) {
     console.info(`[EMAIL LOG - INQUIRY ${inquiry.code}] Notify -> ${salesEmail} | Customer -> ${inquiry.email}`);

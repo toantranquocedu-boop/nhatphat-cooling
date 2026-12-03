@@ -35,7 +35,7 @@ export async function POST(req: Request) {
     name_en: (body.name_en || existing?.name_en || body.name_vi).trim(),
     summary_vi: body.summary_vi ?? existing?.summary_vi ?? "",
     summary_en: body.summary_en ?? existing?.summary_en ?? body.summary_vi ?? "",
-    image: body.image || existing?.image || "/images/products/upright-inox.jpg",
+    image: body.image || existing?.image || "/images/products/nur-4s-1100.jpg",
     gallery: body.gallery ?? existing?.gallery,
     featured: body.featured !== undefined ? Boolean(body.featured) : Boolean(existing?.featured),
     isActive: body.isActive !== undefined ? Boolean(body.isActive) : existing?.isActive !== false,

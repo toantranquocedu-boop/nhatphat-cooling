@@ -31,7 +31,7 @@ export async function POST(req: Request) {
     summary_en: body.summary_en?.trim() || body.summary_vi?.trim() || "",
     equipmentList_vi: Array.isArray(body.equipmentList_vi) ? body.equipmentList_vi : [],
     equipmentList_en: Array.isArray(body.equipmentList_en) ? body.equipmentList_en : [],
-    image: body.image || "/images/factory/hero-industrial.jpg",
+    image: body.image || "/images/products/nuf-6s-1750.jpg",
     year: body.year?.trim() || new Date().getFullYear().toString(),
   };
 

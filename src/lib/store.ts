@@ -95,7 +95,7 @@ function mapProductFromRow(row: Record<string, unknown>): Product {
     name_en: String(row.name_en),
     summary_vi: String(row.summary_vi ?? ""),
     summary_en: String(row.summary_en ?? ""),
-    image: String(row.image ?? "/images/products/upright-inox.jpg"),
+    image: String(row.image ?? "/images/products/nur-4s-1100.jpg"),
     gallery: Array.isArray(row.gallery) ? (row.gallery as string[]) : undefined,
     featured: Boolean(row.featured),
     isActive: row.is_active === undefined ? true : Boolean(row.is_active),
@@ -191,7 +191,7 @@ function mapProjectFromRow(row: Record<string, unknown>): ProjectCase {
     summary_en: String(row.summary_en ?? ""),
     equipmentList_vi: Array.isArray(row.equipment_list_vi) ? (row.equipment_list_vi as string[]) : [],
     equipmentList_en: Array.isArray(row.equipment_list_en) ? (row.equipment_list_en as string[]) : [],
-    image: String(row.image ?? "/images/factory/hero-industrial.jpg"),
+    image: String(row.image ?? "/images/products/nuf-6s-1750.jpg"),
     year: String(row.year ?? "2026"),
   };
 }

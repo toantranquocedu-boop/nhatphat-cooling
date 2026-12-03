@@ -259,16 +259,16 @@ export const dictionaries: Record<Locale, Dictionary> = {
       featuredKicker: "MODEL TIÊU BIỂU",
       featuredTitle: "Sản Phẩm Được Nhà Hàng & Chuỗi F&B Tin Dùng",
       featuredSubtitle:
-        "Thông số kỹ thuật minh bạch theo từng kích thước và dung tích, sản xuất trực tiếp tại nhà máy Điện Lạnh Nhật Phát Hà Nội.",
+        "Thông số kỹ thuật minh bạch theo từng kích thước và dung tích, sản xuất trực tiếp tại nhà máy Nhật Phát Hà Nội.",
       viewAllProducts: "Xem toàn bộ 52 sản phẩm",
       videoKicker: "VIDEO GIỚI THIỆU NHÀ MÁY & SẢN PHẨM",
       videoTitle: "Toàn Cảnh Dây Chuyền Sản Xuất & Các Dòng Thiết Bị Lạnh Nhật Phát",
       videoSubtitle:
         "Bấm xem nhanh trong 32 giây: bàn lạnh inox, tủ bảo quản bia & máy lạnh nhanh 60L, tủ đứng 600L–1750L và quy trình sản xuất trực tiếp tại Hà Nội.",
       oemKicker: "NĂNG LỰC SẢN XUẤT & GIA CÔNG OEM",
-      oemTitle: "Chủ Động Nhà Máy Tại Đại Lộ Thăng Long – Đáp Ứng Mọi Yêu Cầu OEM & Customize",
+      oemTitle: "Chủ Động Nhà Máy Tại Quốc Oai – Hà Nội – Đáp Ứng Mọi Yêu Cầu OEM & Customize",
       oemSubtitle:
-        "Điện Lạnh Nhật Phát trực tiếp thiết kế, gia công cơ khí chính xác, đổ foam cách nhiệt và kiểm thử nhiệt độ xuất xưởng cho các thương hiệu F&B, khách sạn, siêu thị và đối tác phân phối toàn quốc.",
+        "Nhật Phát trực tiếp thiết kế, gia công cơ khí chính xác, đổ foam cách nhiệt và kiểm thử nhiệt độ xuất xưởng cho các thương hiệu F&B, khách sạn, siêu thị và đối tác phân phối toàn quốc.",
       oemBullets: [
         "Gia công OEM theo thương hiệu riêng (Private Label) với dải dung tích từ 72L đến 1.750L",
         "Tùy biến kích thước, vật liệu Inox 304/201, cánh kính Low-E sấy điện hoặc kính lùa 2 mặt",
@@ -287,7 +287,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       viewAllNews: "Xem tất cả bài viết",
       ctaBandTitle: "Cần Tư Vấn Kỹ Thuật Hoặc Tham Quan Nhà Máy Sản Xuất?",
       ctaBandSubtitle:
-        "Đội ngũ kỹ sư Điện Lạnh Nhật Phát sẵn sàng tư vấn kích thước, công suất lắp đặt và giải pháp gia công OEM phù hợp với mặt bằng thực tế.",
+        "Đội ngũ kỹ sư Nhật Phát sẵn sàng tư vấn kích thước, công suất lắp đặt và giải pháp gia công OEM phù hợp với mặt bằng thực tế.",
       ctaBandContact: "Gửi thông tin liên hệ",
       ctaBandZalo: "Chat Zalo kỹ thuật ngay",
     },
@@ -431,7 +431,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     oemPage: {
       kicker: "NHÀ MÁY SẢN XUẤT · OEM · HỢP TÁC ĐẠI LÝ",
-      title: "Nhà Máy Điện Lạnh Nhật Phát — Đối Tác OEM & Phân Phối Toàn Quốc",
+      title: "Nhà Máy Nhật Phát — Đối Tác OEM & Phân Phối Toàn Quốc",
       subtitle:
         "Tọa lạc tại Sân Bóng Phượng Cách, Quốc Oai, Hà Nội — làm chủ hoàn toàn quy trình cơ khí inox, đổ foam PU, lắp ráp hệ lạnh R290 và kiểm định vận hành thực tế.",
       capTitle: "Năng Lực Dây Chuyền Nhà Máy",
@@ -511,7 +511,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       submitBtn: "Gửi thông tin hợp tác ngay",
       successTitle: "Đã tiếp nhận thông tin hợp tác!",
       successDesc:
-        "Cảm ơn bạn đã kết nối với Nhà máy Điện Lạnh Nhật Phát. Chúng tôi đã gửi email xác nhận và sẽ phản hồi trực tiếp trong ngày làm việc.",
+        "Cảm ơn bạn đã kết nối với Nhà máy Nhật Phát. Chúng tôi đã gửi email xác nhận và sẽ phản hồi trực tiếp trong ngày làm việc.",
     },
     newsPage: {
       title: "Kiến Thức & Tin Tức Điện Lạnh Công Nghiệp",
@@ -523,9 +523,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       relatedProductsTitle: "Thiết Bị Lạnh Đề Xuất",
     },
     contactPage: {
-      title: "Liên Hệ Điện Lạnh Nhật Phát",
+      title: "Liên Hệ Nhật Phát",
       subtitle:
-        "Kết nối trực tiếp với nhà máy sản xuất tại An Khánh – Hà Nội để được tư vấn kỹ thuật, đặt lịch tham quan xưởng hoặc hỗ trợ bảo hành.",
+        "Kết nối trực tiếp với nhà máy sản xuất tại Quốc Oai – Hà Nội để được tư vấn kỹ thuật, đặt lịch tham quan xưởng hoặc hỗ trợ bảo hành.",
       companyInfoTitle: "Thông Tin Pháp Lý & Nhà Máy",
       taxCodeLabel: "Mã số thuế",
       factoryLabel: "Địa chỉ nhà máy",
@@ -544,7 +544,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       productLines: "Dòng sản phẩm chính",
       contactTitle: "Thông tin nhà máy",
       warrantyBadge: "Bảo hành 24T thiết bị · 36T máy nén · Hỗ trợ kỹ thuật trọn đời",
-      copyright: "Bản quyền thuộc về Công ty TNHH TM & SX Điện Lạnh Nhật Phát.",
+      copyright: "Bản quyền thuộc về Công ty TNHH TM & SX Nhật Phát.",
     },
   },
   en: {
@@ -593,9 +593,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       videoSubtitle:
         "Watch our 32-second overview covering stainless prep counters, draft beer flash chillers, upright freezers, and direct Hanoi manufacturing.",
       oemKicker: "MANUFACTURING & OEM CAPABILITY",
-      oemTitle: "Direct Factory on Thang Long Blvd — Built for OEM & Custom Refrigeration",
+      oemTitle: "Direct Factory in Quoc Oai, Hanoi — Built for OEM & Custom Refrigeration",
       oemSubtitle:
-        "Nhat Phat Refrigeration controls sheet-metal CNC fabrication, PU foaming, R290 cooling assembly, and 28–32°C ambient performance testing in-house for nationwide distributors and hospitality projects.",
+        "Nhat Phat controls sheet-metal CNC fabrication, PU foaming, R290 cooling assembly, and 28–32°C ambient performance testing in-house for nationwide distributors and hospitality projects.",
       oemBullets: [
         "Private-label OEM manufacturing across 72L to 1,750L commercial footprints",
         "Custom dimensions, SUS304/201 stainless grades, heated Low-E glass, or dual-side sliding glass",
@@ -850,9 +850,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       relatedProductsTitle: "Recommended Refrigeration Units",
     },
     contactPage: {
-      title: "Contact Nhat Phat Refrigeration",
+      title: "Contact Nhat Phat",
       subtitle:
-        "Reach our manufacturing facility in An Khanh, Hanoi directly for technical consultation, factory visits, or warranty support.",
+        "Reach our manufacturing facility in Quoc Oai, Hanoi directly for technical consultation, factory visits, or warranty support.",
       companyInfoTitle: "Corporate & Factory Details",
       taxCodeLabel: "Tax Code (MST)",
       factoryLabel: "Factory Address",
@@ -871,7 +871,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       productLines: "Product Lines",
       contactTitle: "Factory & Contact",
       warrantyBadge: "24M Unit Warranty · 36M Compressor · Lifetime Technical Support",
-      copyright: "All rights reserved by Nhat Phat Refrigeration Trading & Manufacturing Co., Ltd.",
+      copyright: "All rights reserved by Nhat Phat Trading & Manufacturing Co., Ltd.",
     },
   },
 };

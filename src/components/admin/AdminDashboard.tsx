@@ -285,7 +285,7 @@ export function AdminDashboard() {
         year: new Date().getFullYear().toString(),
         summary_vi: "",
         summary_en: "",
-        image: "/images/factory/hero-industrial.jpg",
+        image: "/images/products/nuf-6s-1750.jpg",
         equipmentTextVi: "",
         equipmentTextEn: "",
       });
@@ -461,7 +461,7 @@ export function AdminDashboard() {
                 Admin CMS & Lead Center
               </span>
               <span className="text-[11px] text-steel-400">
-                Vận hành web Điện Lạnh Nhật Phát
+                Vận hành web Nhật Phát
               </span>
             </div>
           </div>
@@ -717,7 +717,7 @@ export function AdminDashboard() {
                     doorCount: 2,
                     coolingType: "fan",
                     refrigerantVoltage: "R290 | 220V/50Hz",
-                    image: "/images/products/upright-inox.jpg",
+                    image: "/images/products/nur-4s-1100.jpg",
                     featured: false,
                     isActive: true,
                   })
@@ -830,7 +830,7 @@ export function AdminDashboard() {
                   setEditingArticle({
                     category_vi: "Kiến thức điện lạnh",
                     category_en: "Technical Insights",
-                    coverImage: "/images/factory/oem-factory.jpg",
+                    coverImage: "/images/products/ncr-2s-1500-inox.jpg",
                     publishedAt: new Date().toISOString().slice(0, 10),
                     readTimeMinutes: 4,
                     featured: true,

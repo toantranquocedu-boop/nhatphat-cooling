@@ -18,11 +18,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND.siteUrl),
   title: {
-    default: "Điện Lạnh Nhật Phát | Thiết Bị Lạnh Công Nghiệp & Gia Công OEM",
-    template: "%s | Điện Lạnh Nhật Phát",
+    default: "Nhật Phát | Thiết Bị Lạnh Công Nghiệp & Gia Công OEM",
+    template: "%s | Nhật Phát",
   },
   description:
-    "Công ty TNHH TM & SX Điện Lạnh Nhật Phát — Nhà máy sản xuất, gia công OEM và phân phối tủ đông inox, tủ mát inox, bàn lạnh, bàn salad và tủ lạnh customize toàn quốc.",
+    "Công ty TNHH TM & SX Nhật Phát — Nhà máy sản xuất, gia công OEM và phân phối tủ đông inox, tủ mát inox, bàn lạnh, bàn salad và tủ lạnh customize toàn quốc.",
 };
 
 export default function RootLayout({

@@ -19,11 +19,11 @@ export async function generateMetadata({
   return locale === "en"
     ? {
         title: "Contact Factory & Sales",
-        description: `Contact Nhat Phat Refrigeration at ${settings.factoryAddressEn}. Hotline/Zalo: ${settings.hotlineIntl}.`,
+        description: `Contact Nhat Phat at ${settings.factoryAddressEn}. Hotline/Zalo: ${settings.hotlineIntl}.`,
       }
     : {
-        title: "Liên Hệ Nhà Máy Điện Lạnh Nhật Phát",
-        description: `Liên hệ Công ty TNHH TM & SX Điện Lạnh Nhật Phát — ${settings.factoryAddressVi}. Hotline/Zalo: ${settings.hotlineDisplay}.`,
+        title: "Liên Hệ Nhà Máy Nhật Phát",
+        description: `Liên hệ Công ty TNHH TM & SX Nhật Phát — ${settings.factoryAddressVi}. Hotline/Zalo: ${settings.hotlineDisplay}.`,
       };
 }
 
@@ -59,11 +59,16 @@ export default async function ContactPage({
         {/* Left: Corporate & Factory Info */}
         <div className="lg:col-span-5 space-y-6">
           <div className="bg-white rounded-2xl border border-steel-200 p-6 shadow-sm space-y-5">
-            <img
-              src={BRAND.letterheadPath}
-              alt="Điện Lạnh Nhật Phát"
-              className="w-full rounded-lg border border-steel-100"
-            />
+            <div className="rounded-xl border border-steel-100 bg-surface-subtle p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+              <img
+                src={BRAND.logoPath}
+                alt="Nhật Phát"
+                className="h-10 w-auto object-contain object-left shrink-0"
+              />
+              <p className="text-xs font-extrabold text-brand-700 leading-snug">
+                {locale === "en" ? BRAND.companyNameEn : BRAND.companyNameVi}
+              </p>
+            </div>
             <h2 className="font-extrabold text-steel-900 text-lg">
               {dict.contactPage.companyInfoTitle}
             </h2>
@@ -147,8 +152,8 @@ export default async function ContactPage({
 
           <div className="bg-white rounded-2xl border border-steel-200 overflow-hidden shadow-sm h-72">
             <iframe
-              title="Bản đồ Nhà máy Điện Lạnh Nhật Phát"
-              src="https://www.google.com/maps?q=Km+15+Dai+Lo+Thang+Long+An+Khanh+Ha+Noi&output=embed"
+              title="Bản đồ Nhà máy Nhật Phát"
+              src="https://www.google.com/maps?q=San+Bong+Phuong+Cach+Quoc+Oai+Ha+Noi&output=embed"
               className="w-full h-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

@@ -21,12 +21,12 @@ import type { CategorySlug, Locale, Product } from "@/types";
 export const dynamic = "force-dynamic";
 
 const CATEGORY_LIFESTYLE_IMG: Record<CategorySlug, string> = {
-  "counter-inox": "/images/lifestyle/counter-inox.jpg",
-  "beer-cabinet": "/images/lifestyle/beer-cabinet.jpg",
-  "counter-glass": "/images/lifestyle/counter-glass.jpg",
-  saladette: "/images/lifestyle/saladette.jpg",
-  "upright-inox": "/images/lifestyle/upright-inox.jpg",
-  customize: "/images/lifestyle/customize-oem.jpg",
+  "counter-inox": "/images/products/ncr-2s-1500-inox.jpg",
+  "beer-cabinet": "/images/products/beer-dw-top-4b.jpg",
+  "counter-glass": "/images/products/nc-2g-1200-glass.jpg",
+  saladette: "/images/products/nsr-2s-1200.jpg",
+  "upright-inox": "/images/products/nur-4s-1100.jpg",
+  customize: "/images/products/nl-1350-glass.jpg",
 };
 
 const CATEGORY_SHOWCASE_MODELS: Record<CategorySlug, string[]> = {
@@ -69,7 +69,10 @@ export default async function HomePage({
     getSiteSettings(),
   ]);
   const featuredArticles = allArticles.slice(0, 3);
-  const heroBgImage = settings.heroBannerImage || "/images/factory/hero-industrial.jpg";
+  const heroBgImage =
+    settings.heroBannerImage && !settings.heroBannerImage.includes("hero-industrial")
+      ? settings.heroBannerImage
+      : "";
   const heroTitleLine1 =
     (locale === "en" ? settings.heroTitleEn : settings.heroTitleVi)?.trim() ||
     dict.hero.titleLine1;
@@ -84,10 +87,12 @@ export default async function HomePage({
     <div>
       {/* 1. HERO — LUMINOUS SAPPHIRE FROST + SNOWFLAKE REFRIGERATION SHOWCASE */}
       <section className="relative bg-frost-sapphire text-white overflow-hidden">
-        <div
-          className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity"
-          style={{ backgroundImage: `url('${heroBgImage}')` }}
-        />
+        {heroBgImage ? (
+          <div
+            className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity"
+            style={{ backgroundImage: `url('${heroBgImage}')` }}
+          />
+        ) : null}
         <div className="absolute inset-0 bg-snowflake-mesh pointer-events-none" />
         {/* Crisp decorative snowflake accents */}
         <Snowflake className="hidden md:block absolute -top-10 -left-10 w-64 h-64 text-sky-200/10 pointer-events-none" strokeWidth={1} />
@@ -284,21 +289,23 @@ export default async function HomePage({
 
                   {/* 5-Column Row: 1 Tall Lifestyle Photo Left + 4 Crisp Product Cards Right */}
                   <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
-                    {/* Left Feature Lifestyle Photo */}
+                    {/* Left Feature Studio Spotlight Card */}
                     <Link
                       href={`/${locale}/products?category=${cat.slug}`}
-                      className="group relative lg:col-span-3 rounded-xl overflow-hidden border border-steel-200/90 shadow-sm min-h-[240px] lg:min-h-[300px] block bg-steel-100"
+                      className="group lg:col-span-3 flex flex-col bg-white rounded-xl overflow-hidden border border-brand-200 shadow-sm hover:border-brand-500 hover:shadow-md transition"
                     >
-                      <img
-                        src={CATEGORY_LIFESTYLE_IMG[cat.slug]}
-                        alt={catName}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-brand-900/90 via-brand-800/50 to-transparent p-4 text-white">
+                      <div className="bg-gradient-to-b from-white to-[#F4F8FB] p-5 flex-1 flex items-center justify-center min-h-[190px]">
+                        <img
+                          src={CATEGORY_LIFESTYLE_IMG[cat.slug]}
+                          alt={catName}
+                          className="max-h-[195px] w-full object-contain group-hover:scale-105 transition-transform duration-500"
+                        />
+                      </div>
+                      <div className="bg-gradient-to-br from-[#062135] via-[#013F63] to-[#015581] p-4 text-white">
                         <p className="text-xs font-bold uppercase tracking-wider text-sky-200">
                           {cat.tempBadge}
                         </p>
-                        <p className="text-xs text-white/95 line-clamp-2 mt-0.5 leading-snug">
+                        <p className="text-xs text-white/95 line-clamp-2 mt-1 leading-snug">
                           {locale === "en" ? cat.shortDesc_en : cat.shortDesc_vi}
                         </p>
                       </div>
@@ -392,13 +399,27 @@ export default async function HomePage({
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl">
-              <img
-                src="/images/factory/oem-factory.jpg"
-                alt="Nhà máy sản xuất Điện Lạnh Nhật Phát"
-                className="w-full h-[340px] sm:h-[400px] object-cover"
-              />
-              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-steel-950 via-steel-950/80 to-transparent p-6">
+            <div className="rounded-2xl overflow-hidden border border-white/20 bg-white/10 backdrop-blur-sm shadow-2xl">
+              <div className="grid grid-cols-2 gap-3 p-4">
+                {[
+                  { src: "/images/products/ncr-2s-1500-inox.jpg", alt: "Tủ bàn mát inox Nhật Phát" },
+                  { src: "/images/products/nur-4s-1100.jpg", alt: "Tủ đứng inox Nhật Phát" },
+                  { src: "/images/products/nc-2g-1200-glass.jpg", alt: "Tủ bàn mát cánh kính Nhật Phát" },
+                  { src: "/images/products/beer-dw-top-4b.jpg", alt: "Tủ bảo quản bia Nhật Phát" },
+                ].map((item) => (
+                  <div
+                    key={item.src}
+                    className="bg-white rounded-xl p-3 h-36 sm:h-44 flex items-center justify-center shadow-sm"
+                  >
+                    <img
+                      src={item.src}
+                      alt={item.alt}
+                      className="max-h-full w-full object-contain"
+                    />
+                  </div>
+                ))}
+              </div>
+              <div className="bg-steel-950/90 px-6 py-4 border-t border-white/10">
                 <p className="text-xs font-bold text-ice-400 uppercase tracking-wider">
                   {locale === "en" ? "DIRECT FACTORY LOCATION" : "ĐỊA CHỈ NHÀ MÁY TRỰC TIẾP"}
                 </p>
@@ -431,11 +452,11 @@ export default async function HomePage({
                 key={prj.id}
                 className="bg-white rounded-xl border border-steel-200/90 overflow-hidden grid grid-cols-1 sm:grid-cols-12 shadow-sm hover:shadow-md hover:border-brand-400 transition"
               >
-                <div className="sm:col-span-5 bg-steel-100">
+                <div className="sm:col-span-5 bg-white p-3 flex items-center justify-center border-b sm:border-b-0 sm:border-r border-steel-100">
                   <img
                     src={prj.image}
                     alt={locale === "en" ? prj.title_en : prj.title_vi}
-                    className="w-full h-48 sm:h-full object-cover"
+                    className="w-full h-44 sm:h-48 object-contain"
                   />
                 </div>
                 <div className="sm:col-span-7 p-5 flex flex-col justify-between space-y-3">
@@ -500,11 +521,11 @@ export default async function HomePage({
                 href={`/${locale}/news/${art.slug}`}
                 className="group bg-white rounded-xl border border-steel-200/90 hover:border-brand-400 hover:shadow-md transition overflow-hidden flex flex-col shadow-sm"
               >
-                <div className="h-48 bg-steel-100 overflow-hidden">
+                <div className="h-48 bg-white border-b border-steel-100 p-3 flex items-center justify-center overflow-hidden">
                   <img
                     src={art.coverImage}
                     alt={locale === "en" ? art.title_en : art.title_vi}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="max-h-full w-full object-contain group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <div className="p-5 flex-1 flex flex-col">

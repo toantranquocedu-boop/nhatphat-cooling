@@ -29,7 +29,7 @@ export async function POST(req: Request) {
     excerpt_en: body.excerpt_en || body.excerpt_vi || "",
     content_vi: body.content_vi || "",
     content_en: body.content_en || body.content_vi || "",
-    coverImage: body.coverImage || "/images/factory/oem-factory.jpg",
+    coverImage: body.coverImage || "/images/products/ncr-2s-1500-inox.jpg",
     publishedAt: body.publishedAt || new Date().toISOString().slice(0, 10),
     readTimeMinutes: Number(body.readTimeMinutes || 4),
     featured: Boolean(body.featured),
