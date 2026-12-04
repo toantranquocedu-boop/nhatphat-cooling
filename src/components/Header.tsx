@@ -49,7 +49,9 @@ export function Header({
       <div className="bg-[var(--header-utility-bg)] text-white text-[13px] border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
           <div className="font-medium tracking-wide truncate">
-            <span className="sm:hidden font-bold tracking-wider">NHAT PHAT COOLING</span>
+            <span className="sm:hidden font-bold tracking-wide text-xs">
+              {locale === "en" ? "NP COOLING" : "NHẬT PHÁT"}
+            </span>
             <span className="hidden sm:inline">
               {locale === "en" ? BRAND.sloganEn : BRAND.sloganVi}
             </span>
