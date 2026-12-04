@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -19,6 +20,30 @@ import { getSiteSettings, listArticles, listProducts, listProjects } from "@/lib
 import type { CategorySlug, Locale, Product } from "@/types";
 
 export const dynamic = "force-dynamic";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const isEn = locale === "en";
+  return {
+    title: isEn
+      ? "Nhat Phat Refrigeration — Commercial Cold Equipment & OEM Factory"
+      : "Điện Lạnh Nhật Phát — Thiết Bị Lạnh Công Nghiệp & Gia Công OEM",
+    description: isEn
+      ? "Direct factory manufacturer of commercial stainless steel chillers, freezers, beer dispensers, saladettes and custom OEM refrigeration in Hanoi, Vietnam. 24-month unit & 36-month compressor warranty."
+      : "Nhà máy sản xuất trực tiếp bàn lạnh inox, tủ đông công nghiệp, tủ bia, tủ salad và gia công OEM/Customize tại Hà Nội. Bảo hành thiết bị 24 tháng, máy nén 36 tháng.",
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        vi: "/vi",
+        en: "/en",
+      },
+    },
+  };
+}
 
 const CATEGORY_LIFESTYLE_IMG: Record<CategorySlug, string> = {
   "counter-inox": "/images/lifestyle/counter-inox.jpg",
