@@ -47,6 +47,17 @@ const config: Config = {
           500: "#D97706",
           600: "#B45309",
         },
+        status: {
+          "success-bg": "var(--status-success-bg)",
+          "success-border": "var(--status-success-border)",
+          "success-text": "var(--status-success-text)",
+          "danger-bg": "var(--status-danger-bg)",
+          "danger-border": "var(--status-danger-border)",
+          "danger-text": "var(--status-danger-text)",
+          "warning-bg": "var(--status-warning-bg)",
+          "warning-border": "var(--status-warning-border)",
+          "warning-text": "var(--status-warning-text)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],

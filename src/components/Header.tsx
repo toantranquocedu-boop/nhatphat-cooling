@@ -49,7 +49,10 @@ export function Header({
       <div className="bg-[var(--header-utility-bg)] text-white text-[13px] border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
           <div className="font-medium tracking-wide truncate">
-            {locale === "en" ? BRAND.sloganEn : BRAND.sloganVi}
+            <span className="sm:hidden font-bold tracking-wider">NHAT PHAT COOLING</span>
+            <span className="hidden sm:inline">
+              {locale === "en" ? BRAND.sloganEn : BRAND.sloganVi}
+            </span>
           </div>
 
           <div className="flex items-center gap-3 shrink-0">
@@ -299,7 +302,7 @@ export function Header({
             <div className="pt-2 border-t border-steel-100 flex items-center gap-2">
               <a
                 href={`tel:${settings.hotlineRaw}`}
-                className="flex-1 min-h-[44px] inline-flex items-center justify-center text-center bg-brand-500 text-white py-2.5 rounded-lg text-sm font-bold spec-mono"
+                className="flex-1 min-h-[44px] inline-flex items-center justify-center text-center bg-brand-500 text-white px-2 py-2.5 rounded-lg text-xs sm:text-sm font-bold spec-mono whitespace-nowrap"
               >
                 Hotline {settings.hotlineDisplay}
               </a>

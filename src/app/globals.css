@@ -27,6 +27,15 @@
   --text-muted: var(--np-steel-600);
   --cta-accent: var(--np-amber-600);
   --cta-accent-hover: var(--np-amber-700);
+  --status-success-bg: #ECFDF5;
+  --status-success-border: #A7F3D0;
+  --status-success-text: #059669;
+  --status-danger-bg: #FEF2F2;
+  --status-danger-border: #FECACA;
+  --status-danger-text: #B91C1C;
+  --status-warning-bg: #FFFBEB;
+  --status-warning-border: #FDE68A;
+  --status-warning-text: #92400E;
 
   /* Layer 3: Component Tokens */
   --header-utility-bg: #013B5A;

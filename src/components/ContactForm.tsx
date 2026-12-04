@@ -67,8 +67,8 @@ export function ContactForm({
 
   if (refCode) {
     return (
-      <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-6 text-center space-y-3">
-        <CheckCircle2 className="w-10 h-10 text-emerald-600 mx-auto" />
+      <div className="bg-status-success-bg border border-status-success-border rounded-xl p-6 text-center space-y-3">
+        <CheckCircle2 className="w-10 h-10 text-status-success-text mx-auto" />
         <h3 className="font-bold text-steel-900">{dict.oemPage.successTitle}</h3>
         <p className="text-xs spec-mono text-brand-700 font-bold">
           {dict.contactForm.refCode}: {refCode}
@@ -81,7 +81,7 @@ export function ContactForm({
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       {error && (
-        <div className="p-3 rounded-lg bg-red-50 border border-red-200 text-xs text-red-700">
+        <div className="p-3 rounded-lg bg-status-danger-bg border border-status-danger-border text-xs text-status-danger-text">
           {error}
         </div>
       )}

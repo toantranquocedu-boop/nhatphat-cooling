@@ -63,8 +63,8 @@ export function OemInquiryForm({ locale, dict }: { locale: Locale; dict: Diction
 
   if (refCode) {
     return (
-      <div className="bg-white rounded-2xl border border-emerald-200 p-8 text-center space-y-4 shadow-sm">
-        <div className="w-14 h-14 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto">
+      <div className="bg-white rounded-2xl border border-status-success-border p-8 text-center space-y-4 shadow-sm">
+        <div className="w-14 h-14 rounded-full bg-status-success-bg text-status-success-text flex items-center justify-center mx-auto">
           <CheckCircle2 className="w-8 h-8" />
         </div>
         <h3 className="text-xl font-bold text-steel-900">{dict.oemPage.successTitle}</h3>
@@ -128,7 +128,7 @@ export function OemInquiryForm({ locale, dict }: { locale: Locale; dict: Diction
       </div>
 
       {error && (
-        <div className="p-3 rounded-lg bg-red-50 border border-red-200 text-xs text-red-700">
+        <div className="p-3 rounded-lg bg-status-danger-bg border border-status-danger-border text-xs text-status-danger-text">
           {error}
         </div>
       )}
