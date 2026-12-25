@@ -1,12 +1,12 @@
 import type { SiteSettings } from "@/types";
 
 export const BRAND = {
-  domain: "nhatphatcooling.com",
+  domain: "nhatphathoreca.com",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL
       ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://dienlanhnhatphat.vercel.app"),
+      : "https://nhatphathoreca.com"),
   shortName: "Nhật Phát",
   companyNameVi: "CÔNG TY TNHH THƯƠNG MẠI VÀ SẢN XUẤT NHẬT PHÁT",
   companyNameEn: "NHAT PHAT TRADING & MANUFACTURING CO., LTD",

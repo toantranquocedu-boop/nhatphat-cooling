@@ -31,7 +31,7 @@ export async function generateMetadata({
   return {
     title: isEn
       ? "Nhat Phat Refrigeration — Commercial Cold Equipment & OEM Factory"
-      : "Điện Lạnh Nhật Phát — Thiết Bị Lạnh Công Nghiệp & Gia Công OEM",
+      : "Nhật Phát — Thiết Bị Lạnh Công Nghiệp & Gia Công OEM",
     description: isEn
       ? "Direct factory manufacturer of commercial stainless steel chillers, freezers, beer dispensers, saladettes and custom OEM refrigeration in Hanoi, Vietnam. 24-month unit & 36-month compressor warranty."
       : "Nhà máy sản xuất trực tiếp bàn lạnh inox, tủ đông công nghiệp, tủ bia, tủ salad và gia công OEM/Customize tại Hà Nội. Bảo hành thiết bị 24 tháng, máy nén 36 tháng.",
