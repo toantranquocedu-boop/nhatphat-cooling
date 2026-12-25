@@ -15,7 +15,7 @@ export const BRAND = {
   hotlineDisplay: "0936 538 989",
   hotlineIntl: "+84 936 538 989",
   zaloUrl: "https://zalo.me/0936538989",
-  email: "cskh@nhatphatcooling.com",
+  email: "nhatphat.dienlanh@gmail.com",
   sloganVi: "Uy tín • Chất lượng • Đổi mới • Đồng hành",
   sloganEn: "Integrity • Quality • Innovation • Partnership",
   factoryAddressVi: "Sân Bóng Phượng Cách, Quốc Oai, Hà Nội",
