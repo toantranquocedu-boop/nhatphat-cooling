@@ -97,7 +97,7 @@ export default async function HomePage({
   const heroBgImage =
     settings.heroBannerImage && !settings.heroBannerImage.includes("hero-industrial")
       ? settings.heroBannerImage
-      : "";
+      : "/images/hero/hero-cover.jpg";
   const heroTitleLine1 =
     (locale === "en" ? settings.heroTitleEn : settings.heroTitleVi)?.trim() ||
     dict.hero.titleLine1;
@@ -110,15 +110,26 @@ export default async function HomePage({
 
   return (
     <div>
-      {/* 1. HERO — LUMINOUS SAPPHIRE FROST + SNOWFLAKE REFRIGERATION SHOWCASE */}
-      <section className="relative bg-frost-sapphire text-white overflow-hidden">
+      {/* 1. HERO — LUXURY ARCHITECTURAL COVER + SAPPHIRE FROST SHOWCASE */}
+      <section className="relative bg-[#062135] text-white overflow-hidden">
         {heroBgImage ? (
-          <div
-            className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-luminosity"
-            style={{ backgroundImage: `url('${heroBgImage}')` }}
-          />
+          <>
+            <img
+              src={heroBgImage}
+              alt=""
+              aria-hidden="true"
+              className="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+            />
+            <div
+              className="absolute inset-0 pointer-events-none"
+              style={{
+                background:
+                  "linear-gradient(100deg, rgba(4,24,39,0.92) 0%, rgba(1,65,102,0.72) 52%, rgba(6,33,53,0.52) 100%)",
+              }}
+            />
+          </>
         ) : null}
-        <div className="absolute inset-0 bg-snowflake-mesh pointer-events-none" />
+        <div className="absolute inset-0 bg-snowflake-mesh opacity-60 pointer-events-none" />
         {/* Crisp decorative snowflake accents */}
         <Snowflake className="hidden md:block absolute -top-10 -left-10 w-64 h-64 text-sky-200/10 pointer-events-none" strokeWidth={1} />
         <Snowflake className="hidden lg:block absolute bottom-6 right-[38%] w-40 h-40 text-sky-100/10 pointer-events-none" strokeWidth={1} />
@@ -178,7 +189,7 @@ export default async function HomePage({
 
                 <div className="relative bg-white rounded-xl p-5 flex items-center justify-center h-56 sm:h-60 overflow-hidden shadow-inner">
                   <img
-                    src="/images/products/ncr-2s-1500-inox.jpg"
+                    src="/images/products/ncr-2s-1200-inox.jpg"
                     alt={
                       locale === "en"
                         ? "Nhat Phat 2-Door Stainless Counter Chiller NCR-2S126"
