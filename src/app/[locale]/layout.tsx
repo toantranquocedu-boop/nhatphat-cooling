@@ -5,6 +5,8 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { getSiteSettings, listProducts } from "@/lib/store";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { IS_TET_THEME } from "@/config/theme";
+import { TetBanner } from "@/components/TetDecor";
 
 export const dynamic = "force-dynamic";
 
@@ -22,6 +24,7 @@ export default async function LocaleLayout({
 
   return (
     <>
+      {IS_TET_THEME && <TetBanner locale={locale} />}
       <Header locale={locale} dict={dict} settings={settings} productCount={activeProducts.length} />
       <main className="flex-1">{children}</main>
       <Footer locale={locale} dict={dict} settings={settings} />

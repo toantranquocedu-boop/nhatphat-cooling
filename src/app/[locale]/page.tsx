@@ -14,6 +14,8 @@ import {
   Truck,
 } from "lucide-react";
 import { BRAND } from "@/config/brand";
+import { IS_TET_THEME } from "@/config/theme";
+import { TetHeroPetals, TetLanterns } from "@/components/TetDecor";
 import { CATEGORIES } from "@/data/seed-products";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getSiteSettings, listArticles, listProducts, listProjects } from "@/lib/store";
@@ -123,13 +125,20 @@ export default async function HomePage({
             <div
               className="absolute inset-0 pointer-events-none"
               style={{
-                background:
-                  "linear-gradient(100deg, rgba(4,24,39,0.92) 0%, rgba(1,65,102,0.72) 52%, rgba(6,33,53,0.52) 100%)",
+                background: IS_TET_THEME
+                  ? "linear-gradient(100deg, rgba(69,10,10,0.88) 0%, rgba(1,55,88,0.72) 52%, rgba(88,28,28,0.50) 100%)"
+                  : "linear-gradient(100deg, rgba(4,24,39,0.92) 0%, rgba(1,65,102,0.72) 52%, rgba(6,33,53,0.52) 100%)",
               }}
             />
           </>
         ) : null}
         <div className="absolute inset-0 bg-snowflake-mesh opacity-60 pointer-events-none" />
+        {IS_TET_THEME && (
+          <>
+            <TetHeroPetals />
+            <TetLanterns />
+          </>
+        )}
         {/* Crisp decorative snowflake accents */}
         <Snowflake className="hidden md:block absolute -top-10 -left-10 w-64 h-64 text-sky-200/10 pointer-events-none" strokeWidth={1} />
         <Snowflake className="hidden lg:block absolute bottom-6 right-[38%] w-40 h-40 text-sky-100/10 pointer-events-none" strokeWidth={1} />
@@ -138,9 +147,21 @@ export default async function HomePage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Copy Column */}
             <div className="lg:col-span-7 space-y-5">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 border border-sky-200/30 text-sky-100 text-[11px] font-bold tracking-wider uppercase backdrop-blur-sm">
-                <Snowflake className="w-3.5 h-3.5 text-sky-200" />
-                {dict.hero.badge}
+              <div
+                className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-[11px] font-bold tracking-wider uppercase backdrop-blur-sm ${
+                  IS_TET_THEME
+                    ? "bg-red-900/45 border-amber-300/50 text-amber-100"
+                    : "bg-white/15 border-sky-200/30 text-sky-100"
+                }`}
+              >
+                <Snowflake
+                  className={`w-3.5 h-3.5 ${IS_TET_THEME ? "text-amber-300" : "text-sky-200"}`}
+                />
+                {IS_TET_THEME
+                  ? locale === "en"
+                    ? "Tet 2027 • Direct Factory Manufacturer"
+                    : "Xuân 2027 • Nhà Máy Sản Xuất & Gia Công OEM"
+                  : dict.hero.badge}
               </div>
 
               <h1 className="font-extrabold tracking-[-0.02em] leading-[1.2] heading-balance">
@@ -159,7 +180,11 @@ export default async function HomePage({
               <div className="flex flex-wrap gap-3 pt-1">
                 <Link
                   href={`/${locale}/products`}
-                  className="inline-flex items-center gap-2 min-h-[44px] bg-white text-brand-700 hover:bg-sky-50 font-extrabold text-sm px-5 py-3 rounded-lg transition shadow-lg shadow-brand-950/25"
+                  className={`inline-flex items-center gap-2 min-h-[44px] font-extrabold text-sm px-5 py-3 rounded-lg transition shadow-lg shadow-brand-950/25 ${
+                    IS_TET_THEME
+                      ? "bg-amber-300 text-red-950 hover:bg-amber-200"
+                      : "bg-white text-brand-700 hover:bg-sky-50"
+                  }`}
                 >
                   {dict.hero.ctaCatalog}
                   <ArrowRight className="w-4 h-4" />
@@ -177,7 +202,11 @@ export default async function HomePage({
             <div className="lg:col-span-5">
               <Link
                 href={`/${locale}/products/tu-ban-mat-2-canh-inox-1200x600-ncr-2s126`}
-                className="group block rounded-2xl bg-white/10 border border-white/20 ring-1 ring-inset ring-white/10 p-4 sm:p-5 backdrop-blur-md shadow-2xl hover:border-sky-200/70 hover:bg-white/15 transition-all"
+                className={`group block rounded-2xl bg-white/10 border ring-1 ring-inset p-4 sm:p-5 backdrop-blur-md shadow-2xl hover:bg-white/15 transition-all ${
+                  IS_TET_THEME
+                    ? "border-amber-300/45 ring-amber-200/20 hover:border-amber-200/80"
+                    : "border-white/20 ring-white/10 hover:border-sky-200/70"
+                }`}
               >
                 <div className="flex items-center justify-between gap-2 mb-3">
                   <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand-900 bg-sky-200 px-2.5 py-1 rounded-md shadow-sm">
