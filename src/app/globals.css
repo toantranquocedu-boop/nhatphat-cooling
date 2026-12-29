@@ -109,31 +109,36 @@
   background: linear-gradient(90deg, #7f1d1d 0%, #991b1b 35%, #b91c1c 50%, #991b1b 65%, #7f1d1d 100%);
 }
 
-@keyframes tet-fall {
+@keyframes tet-snow-fall {
   0% {
     transform: translate3d(0, -10%, 0) rotate(0deg);
     opacity: 0;
   }
-  12% {
-    opacity: 0.72;
+  10% {
+    opacity: 0.85;
   }
-  85% {
-    opacity: 0.55;
+  50% {
+    transform: translate3d(18px, 260px, 0) rotate(140deg);
+  }
+  88% {
+    opacity: 0.7;
   }
   100% {
-    transform: translate3d(28px, 520px, 0) rotate(260deg);
+    transform: translate3d(-10px, 560px, 0) rotate(280deg);
     opacity: 0;
   }
 }
 
-.tet-petal {
+.tet-snowflake {
   position: absolute;
-  top: -16px;
-  border-radius: 65% 35% 65% 35%;
+  top: -22px;
+  color: #e0f2fe;
+  line-height: 1;
   opacity: 0;
   will-change: transform, opacity;
-  animation: tet-fall 12s linear infinite;
-  box-shadow: 0 0 6px rgba(253, 224, 71, 0.25);
+  animation: tet-snow-fall 13s linear infinite;
+  text-shadow: 0 0 8px rgba(186, 230, 253, 0.55);
+  user-select: none;
 }
 
 @keyframes tet-sway {
@@ -154,7 +159,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tet-petals-layer {
+  .tet-snow-layer {
     display: none;
   }
 }

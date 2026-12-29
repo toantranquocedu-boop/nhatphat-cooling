@@ -15,7 +15,12 @@ import {
 } from "lucide-react";
 import { BRAND } from "@/config/brand";
 import { IS_TET_THEME } from "@/config/theme";
-import { TetHeroPetals, TetLanterns } from "@/components/TetDecor";
+import {
+  TetBlossomBranch,
+  TetCardBlossom,
+  TetHeroSnowflakes,
+  TetLanterns,
+} from "@/components/TetDecor";
 import { CATEGORIES } from "@/data/seed-products";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getSiteSettings, listArticles, listProducts, listProjects } from "@/lib/store";
@@ -135,8 +140,16 @@ export default async function HomePage({
         <div className="absolute inset-0 bg-snowflake-mesh opacity-60 pointer-events-none" />
         {IS_TET_THEME && (
           <>
-            <TetHeroPetals />
+            <TetHeroSnowflakes />
             <TetLanterns />
+            <TetBlossomBranch
+              variant="dao"
+              className="hidden md:block pointer-events-none absolute bottom-1 left-0 w-44 h-16 opacity-80 z-[3]"
+            />
+            <TetBlossomBranch
+              variant="mai"
+              className="hidden md:block pointer-events-none absolute bottom-1 right-0 w-44 h-16 opacity-80 z-[3] -scale-x-100"
+            />
           </>
         )}
         {/* Crisp decorative snowflake accents */}
@@ -338,18 +351,26 @@ export default async function HomePage({
                       />
                     </div>
 
-                    <Link
-                      href={`/${locale}/products?category=${cat.slug}`}
-                      className="inline-flex items-center gap-1 px-3 sm:px-4 text-xs sm:text-[13px] font-semibold italic text-brand-600 hover:text-brand-400 transition whitespace-nowrap"
-                    >
-                      <span className="hidden sm:inline">
-                        {locale === "en" ? `View all ${catName}` : `Xem tất cả ${catName}`}
-                      </span>
-                      <span className="sm:hidden">
-                        {locale === "en" ? "View all" : "Xem tất cả"}
-                      </span>
-                      <ChevronRight className="w-4 h-4" />
-                    </Link>
+                    <div className="flex items-center gap-2">
+                      {IS_TET_THEME && (
+                        <TetBlossomBranch
+                          variant={idx % 2 === 0 ? "dao" : "mai"}
+                          className="hidden md:block w-24 h-8 opacity-85 pointer-events-none shrink-0"
+                        />
+                      )}
+                      <Link
+                        href={`/${locale}/products?category=${cat.slug}`}
+                        className="inline-flex items-center gap-1 px-3 sm:px-4 text-xs sm:text-[13px] font-semibold italic text-brand-600 hover:text-brand-400 transition whitespace-nowrap"
+                      >
+                        <span className="hidden sm:inline">
+                          {locale === "en" ? `View all ${catName}` : `Xem tất cả ${catName}`}
+                        </span>
+                        <span className="sm:hidden">
+                          {locale === "en" ? "View all" : "Xem tất cả"}
+                        </span>
+                        <ChevronRight className="w-4 h-4" />
+                      </Link>
+                    </div>
                   </div>
 
                   {/* 5-Column Row: 1 Tall Lifestyle Photo Left + 4 Crisp Product Cards Right */}
@@ -376,7 +397,7 @@ export default async function HomePage({
 
                     {/* Right 4 Clean White-Top / Blue-Bottom Product Cards */}
                     <div className="lg:col-span-9 grid grid-cols-2 md:grid-cols-4 gap-3.5">
-                      {rowProducts.map((product) => {
+                      {rowProducts.map((product, pIdx) => {
                         const prodName = locale === "en" ? product.name_en : product.name_vi;
                         return (
                           <Link
@@ -386,6 +407,9 @@ export default async function HomePage({
                           >
                             {/* Pure White Product Stage */}
                             <div className="relative bg-white p-4 flex-1 flex items-center justify-center min-h-[175px] sm:min-h-[205px]">
+                              {IS_TET_THEME && (
+                                <TetCardBlossom variant={(idx + pIdx) % 2 === 0 ? "dao" : "mai"} />
+                              )}
                               <img
                                 src={product.image}
                                 alt={prodName}
